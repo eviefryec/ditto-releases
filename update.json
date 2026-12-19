@@ -1,9 +1,9 @@
 {
-    "sha256":  "4b7804e0c2fa4eab97bf5853a1bcec9eb34989821afb16a192a9cfdab6e0db81",
-    "version":  "1.9.6",
+    "sha256":  "24a627f4c2583af1163512e719b527da7339033b88e4f3e283126de17568c90e",
+    "version":  "1.9.7",
     "releasePage":  "https://github.com/eviefryec/ditto-releases/releases/latest",
     "publishedAt":  "2026-12-19",
-    "downloadUrl":  "https://github.com/eviefryec/ditto-releases/releases/download/v1.9.6/Ditto-update.zip",
-    "notes":  "Ditto v1.9.6：取消 900 秒任务超时限制。DeepSeek（DSH）、GPT (Codex)、空客助手默认 timeout_seconds=0（不限时），任务会一直运行直到完成或手动停止/取消；仍可在 config.json 填正数秒数（60秒~7天）重新限时。",
-    "size":  12207024
+    "downloadUrl":  "https://github.com/eviefryec/ditto-releases/releases/download/v1.9.7/Ditto-update.zip",
+    "notes":  "Ditto v1.9.7：自动切换网络。电脑端新增 UDP 8778/8788(8788) 局域网发现响应；Android APK v1.9.3 在家同一 Wi-Fi 自动发现电脑走局域网（不用开蒲公英），出门自动切回保存的蒲公英/Tailscale 地址，切换时自动迁移登录 Cookie 与本地设置。另包含 v1.9.6 取消 900 秒任务超时、v1.9.5 GPT 自动同意开关。",
+    "size":  14906858
 }
