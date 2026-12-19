@@ -1,9 +1,9 @@
 {
-    "sha256":  "66f84cd376e1c5e2c0b9f289805cd72c83dafc1cddfcacd766968da542add7ba",
-    "version":  "1.9.4",
+    "sha256":  "d7ee8d31b2ace2dd531ad77056ec012988fa588051dd532e653c359ed66a6302",
+    "version":  "1.9.5",
     "releasePage":  "https://github.com/eviefryec/ditto-releases/releases/latest",
     "publishedAt":  "2026-12-19",
-    "downloadUrl":  "https://github.com/eviefryec/ditto-releases/releases/download/v1.9.4/Ditto-update.zip",
-    "notes":  "Ditto v1.9.4：新增在线更新按钮与红点提醒，下载后校验 SHA-256 并自动重启；已是最新版本不重复下载。",
-    "size":  10430097
+    "downloadUrl":  "https://github.com/eviefryec/ditto-releases/releases/download/v1.9.5/Ditto-update.zip",
+    "notes":  "Ditto v1.9.5：GPT (Codex) 面板复用自动同意开关（默认开启、记住选择）；开启自动执行全部命令，关闭时限制在工作区内；分别记住 DeepSeek/GPT 上次工作区；朋友版默认全部指令自动同意。",
+    "size":  10436511
 }
