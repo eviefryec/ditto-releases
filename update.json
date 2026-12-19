@@ -1,0 +1,9 @@
+{
+    "sha256":  "66f84cd376e1c5e2c0b9f289805cd72c83dafc1cddfcacd766968da542add7ba",
+    "version":  "1.9.4",
+    "releasePage":  "https://github.com/eviefryec/ditto-releases/releases/latest",
+    "publishedAt":  "2026-12-19",
+    "downloadUrl":  "https://github.com/eviefryec/ditto-releases/releases/download/v1.9.4/Ditto-update.zip",
+    "notes":  "Ditto v1.9.4：新增在线更新按钮与红点提醒，下载后校验 SHA-256 并自动重启；已是最新版本不重复下载。",
+    "size":  10430097
+}
